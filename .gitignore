@@ -1,0 +1,14 @@
+.dart_tool/
+build/
+.flutter-plugins*
+ios/Pods/
+android/.gradle/
+.DS_Store
+.idea/
+
+# signing / secrets
+android/key.properties
+*.jks
+*.keystore
+*.p8
+*service-account*.json
